@@ -96,8 +96,8 @@
         return tamil ? "இணையதளத்தில் internship விவரங்கள் குறிப்பிடப்படவில்லை. " + contact : "Internship details aren't listed on the website. Please contact the team at " + emailLink() + " or " + phoneLink() + " to ask about current opportunities.";
       }
       return tamil
-        ? 'Careers பக்கத்தில் XML & ePub Executive, Data Processing Executive, AI Data Annotator (Voice & Non-Voice), Media Localisation Editor ஆகிய பணியிடங்கள் பட்டியலிடப்பட்டுள்ளன. <a href="careers.html#open-roles">பணியிடங்கள் மற்றும் விண்ணப்பம்</a>.'
-        : 'The careers page lists XML & ePub Executive, Data Processing Executive, AI Data Annotator (Voice & Non-Voice), and Media Localisation Editor roles. See <a href="careers.html#open-roles">open positions and apply</a>. The website says application reviews take 3–5 working days.';
+        ? 'Careers பக்கத்தில் XML & ePub Executive, InDesign Typesetting Executive, PDF Accessibility Specialist, Copy Editor, Pre-Editor, Data Entry Executive ஆகிய பணியிடங்கள் பட்டியலிடப்பட்டுள்ளன. <a href="careers.html#open-roles">பணியிடங்கள் மற்றும் விண்ணப்பம்</a>.'
+        : 'The careers page lists XML & ePub Executive, InDesign Typesetting Executive, PDF Accessibility Specialist, Copy Editor, Pre-Editor, and Data Entry Executive roles. See <a href="careers.html#open-roles">open positions and apply</a>. The website says application reviews take 3–5 working days.';
     }
 
     if (/\b(address|location|located|office|where are you|where is|thuckalay|madurai)\b/.test(text) || /முகவரி|எங்கே|இடம்/.test(text)) {
@@ -302,9 +302,6 @@
       if (chatWindow.classList.contains("open")) scheduleKeyboardLayout();
     }, { passive: true });
 
-    if (window.emailjs && typeof window.emailjs.init === "function") {
-      window.emailjs.init({ publicKey: "eOLCPZHW3sfnApbFD" });
-    }
     button.setAttribute("aria-label", "How Can We Help? ✨");
     var launcherLabel = button.querySelector(".chatbot-tooltip");
     if (launcherLabel) launcherLabel.textContent = "How Can We Help? ✨";
@@ -464,38 +461,10 @@
             "\nService: " + values.service + "\n" + details
           );
 
-        if (!window.emailjs || typeof window.emailjs.send !== "function") {
-          status.textContent = "We couldn't send this enquiry right now. Please email our team or use the pre-filled email draft below.";
-          addFallbackDraft(form, draft);
-          return;
-        }
-
-        submitButton.disabled = true;
-        submitButton.textContent = "Sending...";
-        status.textContent = "";
-        window.emailjs.send("service_qoouqes", "template_656lb9e", {
-          from_name: values.name,
-          from_email: values.email,
-          service: values.service,
-          message: details
-        }).then(function () {
-          status.className = "chatbot-form-status success";
-          status.textContent = "Your enquiry has been sent. Our team will be in touch.";
-          form.reset();
-          var closing = addMessage(
-            "Quatro",
-            "Thanks for stopping by! ✨ Great projects start with great conversations. Let's create something wonderful together!",
-            false
-          );
-          addContactLinks(closing);
-        }).catch(function (error) {
-          console.error("Chatbot project enquiry error:", error);
-          status.textContent = "We couldn't send your enquiry just now. Please email our team directly or use this pre-filled draft.";
-          addFallbackDraft(form, draft);
-        }).finally(function () {
-          submitButton.disabled = false;
-          submitButton.textContent = "Send project enquiry";
-        });
+        status.className = "chatbot-form-status";
+        status.textContent = "Opening your email app with a pre-filled enquiry.";
+        addFallbackDraft(form, draft);
+        window.location.href = draft;
       });
       messages.scrollTop = messages.scrollHeight;
     }
