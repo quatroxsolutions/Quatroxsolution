@@ -774,7 +774,7 @@
         </div>
         <div class="hero-stats">
             <div class="hero-stat">
-                <div class="hero-stat-num">4+</div>
+                <div class="hero-stat-num">6+</div>
                 <div class="hero-stat-label">Open Positions</div>
             </div>
             <div class="hero-stat">
@@ -797,7 +797,7 @@
                 <div class="roles-section-label">Current Openings</div>
                 <h2 class="roles-title">Open Positions</h2>
             </div>
-            <div class="roles-count-badge">4 Roles Available</div>
+            <div class="roles-count-badge">7 Roles Available</div>
         </div>
         <div class="roles-divider"></div>
 
@@ -807,76 +807,132 @@
             <button class="filter-btn" onclick="filterRoles('Data', this)">Data</button>
             <button class="filter-btn" onclick="filterRoles('Voice', this)">Voice &amp; AI</button>
             <button class="filter-btn" onclick="filterRoles('Media', this)">Media</button>
+<button class="filter-btn" onclick="filterRoles('Media', this)">Media</button>
         </div>
+<div class="roles-list" id="rolesList">
 
-        <div class="roles-list" id="rolesList">
-
-            <div class="role-card fade-text" data-dept="Technical">
-                <div class="role-card-top">
-                    <div class="role-icon-wrap"><span>📄</span></div>
-                    <div class="role-title">XML &amp; ePub Executive</div>
-                    <div class="role-tags">
-                        <span class="role-tag tag-dept">Technical</span>
-                        <span class="role-tag">Full-time</span>
-                    </div>
-                </div>
-                <div class="role-card-bottom">
-                    <span class="role-loc-line">📍 Thuckalay / Madurai</span>
-                    <button class="apply-btn" onclick="selectJob('XML & ePub Executive')">Apply Now →</button>
-                </div>
+    <div class="role-card fade-text" data-dept="Technical">
+        <div class="role-card-top">
+            <div class="role-icon-wrap"><span>📄</span></div>
+            <div class="role-title">XML &amp; ePub Executive</div>
+            <p class="role-desc">Convert manuscripts and source files into clean, validated XML and ePub 2/3 (reflowable and fixed-layout) for global publishers.</p>
+            <p class="role-skills"><b>Skills:</b> XML/HTML/CSS basics, ePub validation (EpubCheck), attention to detail</p>
+            <div class="role-tags">
+                <span class="role-tag tag-dept">Technical</span>
+                <span class="role-tag">Full-time</span>
             </div>
-
-            <div class="role-card fade-text" data-dept="Data">
-                <div class="role-card-top">
-                    <div class="role-icon-wrap"><span>⚙️</span></div>
-                    <div class="role-title">Data Processing Executive</div>
-                    <div class="role-tags">
-                        <span class="role-tag tag-dept">Data</span>
-                        <span class="role-tag">Full-time</span>
-                    </div>
-                </div>
-                <div class="role-card-bottom">
-                    <span class="role-loc-line">📍 Thuckalay / Madurai</span>
-                    <button class="apply-btn" onclick="selectJob('Data Processing Executive')">Apply Now →</button>
-                </div>
-            </div>
-
-            <div class="role-card fade-text" data-dept="Voice">
-                <div class="role-card-top">
-                    <div class="role-icon-wrap"><span>🎙️</span></div>
-                    <div class="role-title">
-                        AI Data Annotator
-                        <span class="role-title-sub">(Voice &amp; Non-Voice)</span>
-                    </div>
-                    <div class="role-tags">
-                        <span class="role-tag tag-dept">Voice &amp; AI</span>
-                        <span class="role-tag">Full-time</span>
-                    </div>
-                </div>
-                <div class="role-card-bottom">
-                    <span class="role-loc-line">📍 Thuckalay / Madurai</span>
-                    <button class="apply-btn" onclick="selectJob('AI Data Annotator')">Apply Now →</button>
-                </div>
-            </div>
-
-            <div class="role-card fade-text" data-dept="Media">
-                <div class="role-card-top">
-                    <div class="role-icon-wrap"><span>🎬</span></div>
-                    <div class="role-title">Media Localisation Editor</div>
-                    <div class="role-tags">
-                        <span class="role-tag tag-dept">Media</span>
-                        <span class="role-tag">Full-time</span>
-                    </div>
-                </div>
-                <div class="role-card-bottom">
-                    <span class="role-loc-line">📍 Thuckalay / Madurai</span>
-                    <button class="apply-btn" onclick="selectJob('Media Localisation Editor')">Apply Now →</button>
-                </div>
-            </div>
-
+        </div>
+        <div class="role-card-bottom">
+            <span class="role-loc-line">📍 Thuckalay / Madurai</span>
+            <button class="apply-btn" onclick="selectJob('XML & ePub Executive')">Apply Now →</button>
         </div>
     </div>
-</section>
+
+    <div class="role-card fade-text" data-dept="Technical">
+        <div class="role-card-top">
+            <div class="role-icon-wrap"><span>🖋️</span></div>
+            <div class="role-title">InDesign Typesetting Executive</div>
+            <p class="role-desc">Typeset books and journals in Adobe InDesign following publisher style guides, with accurate layout, styles and proofs.</p>
+            <p class="role-skills"><b>Skills:</b> Adobe InDesign, paragraph/character styles, typography, proof correction</p>
+            <div class="role-tags">
+                <span class="role-tag tag-dept">Technical</span>
+                <span class="role-tag">Full-time</span>
+            </div>
+        </div>
+        <div class="role-card-bottom">
+            <span class="role-loc-line">📍 Thuckalay / Madurai</span>
+            <button class="apply-btn" onclick="selectJob('InDesign Typesetting Executive')">Apply Now →</button>
+        </div>
+    </div>
+
+    <div class="role-card fade-text" data-dept="Accessibility">
+        <div class="role-card-top">
+            <div class="role-icon-wrap"><span>♿</span></div>
+            <div class="role-title">PDF Accessibility Specialist</div>
+            <p class="role-desc">Tag and remediate PDFs to meet WCAG 2.1 and PDF/UA standards so content is usable with screen readers.</p>
+            <p class="role-skills"><b>Skills:</b> Adobe Acrobat Pro, PAC checker, WCAG 2.1, PDF/UA tagging</p>
+            <div class="role-tags">
+                <span class="role-tag tag-dept">Accessibility</span>
+                <span class="role-tag">Full-time</span>
+            </div>
+        </div>
+        <div class="role-card-bottom">
+            <span class="role-loc-line">📍 Thuckalay / Madurai</span>
+            <button class="apply-btn" onclick="selectJob('PDF Accessibility Specialist')">Apply Now →</button>
+        </div>
+    </div>
+
+    <div class="role-card fade-text" data-dept="Editorial">
+        <div class="role-card-top">
+            <div class="role-icon-wrap"><span>✍️</span></div>
+            <div class="role-title">Copy Editor</div>
+            <p class="role-desc">Edit manuscripts for grammar, consistency, clarity and house style, and ensure the text is publication-ready.</p>
+            <p class="role-skills"><b>Skills:</b> Excellent English, Chicago/APA style knowledge, Track Changes, eye for detail</p>
+            <div class="role-tags">
+                <span class="role-tag tag-dept">Editorial</span>
+                <span class="role-tag">Full-time</span>
+            </div>
+        </div>
+        <div class="role-card-bottom">
+            <span class="role-loc-line">📍 Thuckalay / Madurai</span>
+            <button class="apply-btn" onclick="selectJob('Copy Editor')">Apply Now →</button>
+        </div>
+    </div>
+
+    <div class="role-card fade-text" data-dept="Editorial">
+        <div class="role-card-top">
+            <div class="role-icon-wrap"><span>📝</span></div>
+            <div class="role-title">Pre-Editor</div>
+            <p class="role-desc">Prepare raw manuscripts before copy editing: clean up files, apply structural styles, and flag queries and missing elements.</p>
+            <p class="role-skills"><b>Skills:</b> MS Word styles, manuscript preparation, English proficiency, organisation</p>
+            <div class="role-tags">
+                <span class="role-tag tag-dept">Editorial</span>
+                <span class="role-tag">Full-time</span>
+            </div>
+        </div>
+        <div class="role-card-bottom">
+            <span class="role-loc-line">📍 Thuckalay / Madurai</span>
+            <button class="apply-btn" onclick="selectJob('Pre-Editor')">Apply Now →</button>
+        </div>
+    </div>
+
+    <div class="role-card fade-text" data-dept="Data">
+        <div class="role-card-top">
+            <div class="role-icon-wrap"><span>⌨️</span></div>
+            <div class="role-title">Data Executive</div>
+            <p class="role-desc">Enter, verify and update data accurately from source documents into spreadsheets and internal systems, meeting daily quality and turnaround targets.</p>
+            <p class="role-skills"><b>Skills:</b> Fast and accurate typing, MS Excel/Word basics, attention to detail, confidentiality</p>
+            <div class="role-tags">
+                <span class="role-tag tag-dept">Data</span>
+                <span class="role-tag">Full-time</span>
+            </div>
+        </div>
+        <div class="role-card-bottom">
+            <span class="role-loc-line">📍 Thuckalay / Madurai</span>
+            <button class="apply-btn" onclick="selectJob('Data Executive')">Apply Now →</button>
+        </div>
+    </div>
+
+    <div class="role-card fade-text" data-dept="Editorial">
+        <div class="role-card-top">
+            <div class="role-icon-wrap"><span>✍️</span></div>
+            <div class="role-title">Content Writer</div>
+            <p class="role-desc">Create clear, engaging and original content for websites, blogs, marketing materials and publishing projects while following brand and editorial guidelines.</p>
+            <p class="role-skills"><b>Skills:</b> Excellent English writing, research, SEO fundamentals, editing, grammar and attention to detail</p>
+            <div class="role-tags">
+                <span class="role-tag tag-dept">Editorial</span>
+                <span class="role-tag">Full-time</span>
+            </div>
+        </div>
+        <div class="role-card-bottom">
+            <span class="role-loc-line">📍 Thuckalay / Madurai</span>
+            <button class="apply-btn" onclick="selectJob('Content Writer')">Apply Now →</button>
+        </div>
+    </div>
+
+</div>
+
+        
 
 <!-- OPEN APPLICATION BAND -->
 <section class="apply-band">
@@ -915,27 +971,39 @@
                     </div>
                     <div class="qx-field">
                         <label>Position Applying For *</label>
-                        <select id="a_position" required>
+                       <div class="role-select-wrap">
+                        <select id="a_position" class="role-native-select" required>
                             <option value="" disabled selected>Select a role...</option>
                             <option>XML &amp; ePub Executive</option>
-                            <option>Data Processing Executive</option>
-                            <option>AI Data Annotator</option>
-                            <option>Media Localisation Editor</option>
+                            <option>InDesign Typesetting Executive</option>
+                            <option>PDF Accessibility Specialist</option>
+                            <option>Copy Editor</option>
+                            <option>Pre-Editor</option>
+                            <option>Content Writer</option>
+                            <option>Data Executive</option>
                             <option>Other / Open Application</option>
                         </select>
+                        <button type="button" id="roleSelectButton" class="role-select-button" aria-haspopup="listbox" aria-expanded="false" aria-controls="roleSelectMenu">
+                            <span id="roleSelectText">Select a role...</span>
+                            <span class="role-select-arrow" aria-hidden="true"></span>
+                        </button>
+                        <div id="roleSelectMenu" class="role-select-menu" role="listbox" aria-label="Position applying for" hidden></div>
+                       </div>
                     </div>
                 </div>
-                <div class="qx-field">
-                    <label>Upload Resume *</label>
-                    <label style="display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(13,13,41,0.18);cursor:pointer;font-size:13px;color:#888;">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" fill="currentColor" viewBox="0 0 16 16"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/><path d="M7.646 1.146a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 2.707V11.5a.5.5 0 0 1-1 0V2.707L5.354 4.854a.5.5 0 1 1-.708-.708z"/></svg>
-                        <span id="resumeLabel">Click to upload PDF, DOC or DOCX (max 5 MB)</span>
-                        <input type="file" accept=".pdf,.doc,.docx" style="display:none;" onchange="updateResumeName(this)">
-                    </label>
-                </div>
-                <div class="qx-field">
-                    <label>Cover Message (optional)</label>
-                    <textarea id="a_cover" placeholder="Tell us a bit about yourself and why you'd like to join Quatrox..." style="height:80px;"></textarea>
+                <div class="qx-field-row">
+                    <div class="qx-field">
+                        <label>Upload Resume *</label>
+                        <label class="resume-upload-label" style="display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(13,13,41,0.18);cursor:pointer;font-size:13px;color:#888;">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" fill="currentColor" viewBox="0 0 16 16"><path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/><path d="M7.646 1.146a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 2.707V11.5a.5.5 0 0 1-1 0V2.707L5.354 4.854a.5.5 0 1 1-.708-.708z"/></svg>
+                            <span id="resumeLabel">Click to upload PDF, DOC or DOCX (max 5 MB)</span>
+                            <input type="file" id="a_resume" accept=".pdf,.doc,.docx" style="display:none;" onchange="updateResumeName(this)">
+                        </label>
+                    </div>
+                    <div class="qx-field">
+                        <label>Cover Message (optional)</label>
+                        <textarea id="a_cover" placeholder="Tell us a bit about yourself and why you'd like to join Quatrox..." style="height:80px;"></textarea>
+                    </div>
                 </div>
                 <div class="qx-form-footer" style="margin-top:16px;">
                     <span class="qx-form-note">We review all applications personally.</span>
@@ -1321,6 +1389,9 @@
 .apply-btn:hover { background: #3478F6; color: #fff; border-color: #3478F6; }
 .role-card:hover .apply-btn { background: #fff; color: #3478F6; border-color: #fff; transform: translateX(4px); }
 .role-card:hover .apply-btn:hover { background: #0D0D29; color: #fff; border-color: #0D0D29; }
+.role-desc { font-size: 14px; line-height: 1.7; color: var(--qx-muted); margin-bottom: 10px; }
+.role-skills { font-size: 12.5px; line-height: 1.6; color: var(--qx-muted); margin-bottom: 14px; }
+.role-skills b { color: var(--qx-navy); }
 
 </style>
 <style>
@@ -1574,7 +1645,7 @@ body { background: var(--qx-tint); }
     padding: 40px 40px 34px;
     box-shadow: 0 24px 60px rgba(52,120,246,0.14);
     position: relative;
-    overflow: hidden;
+    overflow: visible;
 }
 .qx-apply-card::before {
     content: ''; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: var(--qx-grad);
@@ -1595,6 +1666,9 @@ body { background: var(--qx-tint); }
     border: 1.5px solid rgba(52,120,246,0.22);
     border-radius: 10px;
     padding: 12px 14px;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
     transition: border-color .2s, box-shadow .2s, background .2s;
 }
 .qx-field input::placeholder,
@@ -1611,10 +1685,126 @@ body { background: var(--qx-tint); }
 
 .qx-field select {
     padding-right: 38px;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    height: 46px;
+    appearance: none;
+    -webkit-appearance: none;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    font-weight: 500;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%233478F6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: right 14px center;
     cursor: pointer;
+}
+.role-select-wrap {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    position: relative;
+    z-index: 3;
+}
+.role-native-select {
+    position: absolute !important;
+    width: 1px !important;
+    height: 1px !important;
+    min-width: 0 !important;
+    max-width: 1px !important;
+    left: 0 !important;
+    top: 0 !important;
+    opacity: 0 !important;
+    pointer-events: none;
+}
+.role-select-button {
+    width: 100%;
+    min-width: 0;
+    height: 46px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border: 1.5px solid rgba(52,120,246,0.22);
+    border-radius: 10px;
+    padding: 12px 14px;
+    background: #f8fbff;
+    color: var(--qx-text);
+    font: 500 13px 'Geist', 'DM Sans', sans-serif;
+    text-align: left;
+    cursor: pointer;
+}
+.role-select-button:hover,
+.role-select-button:focus-visible,
+.role-select-button[aria-expanded="true"] {
+    border-color: var(--qx-blue);
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(52,120,246,0.14);
+    outline: none;
+}
+#roleSelectText {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.role-select-arrow {
+    width: 9px;
+    height: 9px;
+    flex: 0 0 9px;
+    border-right: 2px solid var(--qx-blue);
+    border-bottom: 2px solid var(--qx-blue);
+    transform: rotate(45deg) translateY(-2px);
+    transition: transform .18s ease;
+}
+.role-select-button[aria-expanded="true"] .role-select-arrow {
+    transform: rotate(225deg) translate(-2px, 2px);
+}
+.role-select-menu {
+    position: fixed;
+    z-index: 10050;
+    box-sizing: border-box;
+    width: 0;
+    max-height: 240px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    border: 1px solid rgba(52,120,246,0.28);
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 16px 38px rgba(13,13,41,0.20);
+    padding: 6px;
+}
+.role-select-option {
+    width: 100%;
+    min-height: 44px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 12px;
+    background: transparent;
+    color: var(--qx-text);
+    font: 500 13px 'Geist', 'DM Sans', sans-serif;
+    text-align: left;
+    cursor: pointer;
+}
+.role-select-option:hover,
+.role-select-option:focus,
+.role-select-option[aria-selected="true"] {
+    background: rgba(52,120,246,0.10);
+    color: var(--qx-blue);
+    outline: none;
+}
+.qx-field select option {
+    color: var(--qx-text);
+    background: #fff;
+    padding: 12px;
 }
 .qx-field textarea { height: 110px !important; resize: vertical; }
 
@@ -1670,6 +1860,10 @@ body { background: var(--qx-tint); }
     .roles-header { grid-template-columns: 1fr; }
     .roles-count-badge { justify-self: start; }
     .apply-band-inner { padding: 44px 32px; }
+    .qx-field-row { min-width: 0; }
+    .qx-field { min-width: 0; }
+    .role-select-wrap,
+    #a_position { width: 100%; max-width: 100%; }
 }
 @media (max-width: 600px) {
     .careers-hero { min-height: auto; padding: 120px 6% 64px; }
@@ -1685,6 +1879,37 @@ body { background: var(--qx-tint); }
     .apply-band-inner { padding: 36px 24px; border-radius: 20px; }
     .apply-band .btn-primary { width: 100%; justify-content: center; }
     .qx-apply-card { padding: 28px 20px 24px; border-radius: 18px; }
+    .qx-apply-card { overflow: visible; }
+    #applyForm,
+    .qx-apply-inner,
+    .qx-apply-card { width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; }
+    #applyForm { overflow: visible; }
+    .qx-field-row { width: 100%; min-width: 0; }
+    .qx-field { width: 100%; min-width: 0; }
+    .qx-field select,
+    .qx-field input,
+    .qx-field textarea { width: 100%; max-width: 100%; }
+    .qx-field select {
+        height: 48px;
+        font-size: 16px;
+        padding: 12px 42px 12px 14px;
+        background-position: right 16px center;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-inline-size: 0;
+        inline-size: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        position: relative;
+        left: 0;
+        right: 0;
+    }
+    .role-select-wrap { display: block; position: relative; width: 100%; max-width: 100%; }
+    .role-select-button { height: 48px; font-size: 16px; }
+    .role-select-menu { max-height: min(240px, calc(100vh - 32px)); }
+    .resume-upload-label { width: 100%; max-width: 100%; box-sizing: border-box; }
+    .resume-upload-label span { min-width: 0; line-height: 1.45; overflow-wrap: anywhere; }
     .qx-form-footer { flex-direction: column; align-items: stretch; text-align: center; }
     .qx-form-btn { width: 100%; }
 }
@@ -1712,15 +1937,8 @@ body { background: var(--qx-tint); }
 }
 </style>
 
-<!-- EmailJS SDK -->
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-
 <script>
-    /* ── EmailJS config (same as contact page) ── */
-    var EJS_PUBLIC_KEY       = "eOLCPZHW3sfnApbFD";
-    var EJS_SERVICE_ID       = "service_qoouqes";
-    var EJS_TEMPLATE_APPLY   = "template_656lb9e";
-    emailjs.init({ publicKey: EJS_PUBLIC_KEY });
+var API_URL = "http://localhost:3000/apply"; // live-la deployed backend URL maathanum
 
     /* ── Scroll fade observer ── */
     const fadeTexts = document.querySelectorAll(".fade-text");
@@ -1788,35 +2006,178 @@ window.addEventListener("scroll", function () {
                 break;
             }
         }
+        syncRoleSelect();
         document.getElementById("apply").scrollIntoView({ behavior: "smooth" });
     }
 
-    /* ── Apply form submit via EmailJS ── */
+    (function setupRoleSelect() {
+        var nativeSelect = document.getElementById("a_position");
+        var button = document.getElementById("roleSelectButton");
+        var text = document.getElementById("roleSelectText");
+        var menu = document.getElementById("roleSelectMenu");
+        if (!nativeSelect || !button || !text || !menu) return;
+
+        function buildOptions() {
+            menu.innerHTML = "";
+            Array.prototype.forEach.call(nativeSelect.options, function (option, index) {
+                if (index === 0) return;
+                var item = document.createElement("button");
+                item.type = "button";
+                item.className = "role-select-option";
+                item.setAttribute("role", "option");
+                item.setAttribute("aria-selected", nativeSelect.selectedIndex === index ? "true" : "false");
+                item.dataset.index = String(index);
+                item.textContent = option.text;
+                item.addEventListener("click", function () {
+                    nativeSelect.selectedIndex = index;
+                    syncRoleSelect();
+                    closeRoleMenu();
+                    button.focus();
+                });
+                menu.appendChild(item);
+            });
+        }
+
+        function syncRoleSelect() {
+            var selected = nativeSelect.options[nativeSelect.selectedIndex];
+            text.textContent = selected && nativeSelect.selectedIndex > 0 ? selected.text : "Select a role...";
+            Array.prototype.forEach.call(menu.querySelectorAll(".role-select-option"), function (item) {
+                item.setAttribute("aria-selected", Number(item.dataset.index) === nativeSelect.selectedIndex ? "true" : "false");
+            });
+        }
+        window.syncRoleSelect = syncRoleSelect;
+
+        function positionRoleMenu() {
+            var rect = button.getBoundingClientRect();
+            var viewportWidth = document.documentElement.clientWidth;
+            var viewportHeight = window.innerHeight;
+            var margin = 8;
+            var menuWidth = rect.width;
+            var left = Math.max(margin, Math.min(rect.left, viewportWidth - menuWidth - margin));
+            var gap = 6;
+            var aboveSpace = Math.max(0, rect.top - margin - gap);
+            var submitButton = document.getElementById("applyBtn");
+            var submitRect = submitButton ? submitButton.getBoundingClientRect() : null;
+            var belowLimit = submitRect
+                ? Math.min(viewportHeight - margin - gap, submitRect.top - gap)
+                : viewportHeight - margin - gap;
+            var belowSpace = Math.max(0, belowLimit - rect.bottom - margin);
+            var openUp = belowSpace < 220 && aboveSpace > belowSpace;
+            var availableHeight = openUp ? aboveSpace : belowSpace;
+            var menuHeight = Math.max(80, Math.min(240, availableHeight));
+
+            menu.style.width = menuWidth + "px";
+            menu.style.left = left + "px";
+            menu.style.maxHeight = menuHeight + "px";
+            menu.style.top = openUp
+                ? Math.max(margin, rect.top - gap - menuHeight) + "px"
+                : Math.min(viewportHeight - margin - menuHeight, rect.bottom + gap) + "px";
+            menu.style.bottom = "auto";
+        }
+
+        function openRoleMenu() {
+            buildOptions();
+            syncRoleSelect();
+            menu.hidden = false;
+            button.setAttribute("aria-expanded", "true");
+            positionRoleMenu();
+            var selected = menu.querySelector('[aria-selected="true"]');
+            if (selected) selected.scrollIntoView({ block: "nearest" });
+        }
+
+        function closeRoleMenu() {
+            menu.hidden = true;
+            button.setAttribute("aria-expanded", "false");
+        }
+
+        button.addEventListener("click", function () {
+            if (menu.hidden) openRoleMenu();
+            else closeRoleMenu();
+        });
+        button.addEventListener("keydown", function (event) {
+            if (event.key === "ArrowDown" || event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                openRoleMenu();
+                var first = menu.querySelector(".role-select-option");
+                if (first) first.focus();
+            }
+        });
+        menu.addEventListener("keydown", function (event) {
+            var items = Array.prototype.slice.call(menu.querySelectorAll(".role-select-option"));
+            var index = items.indexOf(document.activeElement);
+            if (event.key === "Escape") {
+                event.preventDefault();
+                closeRoleMenu();
+                button.focus();
+            } else if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+                event.preventDefault();
+                var next = event.key === "ArrowDown" ? Math.min(items.length - 1, index + 1) : Math.max(0, index - 1);
+                if (items[next]) items[next].focus();
+            } else if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                var activeItem = document.activeElement;
+                if (activeItem && activeItem.classList.contains("role-select-option")) {
+                    activeItem.click();
+                }
+            } else if (event.key === "Home") {
+                event.preventDefault();
+                if (items[0]) items[0].focus();
+            } else if (event.key === "End") {
+                event.preventDefault();
+                if (items[items.length - 1]) items[items.length - 1].focus();
+            }
+        });
+        document.addEventListener("click", function (event) {
+            if (!menu.hidden && !menu.contains(event.target) && !button.contains(event.target)) closeRoleMenu();
+        });
+        window.addEventListener("resize", function () { if (!menu.hidden) positionRoleMenu(); });
+        window.addEventListener("scroll", function () { if (!menu.hidden) positionRoleMenu(); }, true);
+        nativeSelect.addEventListener("change", syncRoleSelect);
+        syncRoleSelect();
+    })();
+
+       /* ── Apply form submit via backend ── */
     function handleApplySubmit(e) {
         e.preventDefault();
         var btn = document.getElementById("applyBtn");
+        var resumeFile = document.getElementById("a_resume").files[0];
+
+        if (!resumeFile) {
+            showToast("Please upload your resume.");
+            return;
+        }
+        if (resumeFile.size > 5 * 1024 * 1024) {
+            showToast("Resume must be under 5 MB.");
+            return;
+        }
+
         btn.textContent = "Submitting...";
         btn.disabled = true;
 
-        var params = {
-            applicant_name:  document.getElementById("a_name").value,
-            applicant_email: document.getElementById("a_email").value,
-            applicant_phone: document.getElementById("a_phone").value,
-            position:        document.getElementById("a_position").value,
-            cover_message:   document.getElementById("a_cover").value
-        };
+        var formData = new FormData();
+        formData.append("name",     document.getElementById("a_name").value);
+        formData.append("email",    document.getElementById("a_email").value);
+        formData.append("phone",    document.getElementById("a_phone").value);
+        formData.append("position", document.getElementById("a_position").value);
+        formData.append("message",  document.getElementById("a_cover").value);
+        formData.append("resume",   resumeFile);
 
-        emailjs.send(EJS_SERVICE_ID, EJS_TEMPLATE_APPLY, params)
-            .then(function() {
-                showToast("✓ Application submitted! We'll be in touch within 3–5 days.");
-                document.getElementById("applyForm").reset();
-                document.getElementById("resumeLabel").textContent = "Click to upload PDF, DOC or DOCX (max 5 MB)";
+        fetch(API_URL, { method: "POST", body: formData })
+            .then(function (res) { return res.json(); })
+            .then(function (data) {
+                if (data.success) {
+                    showToast("✓ Application submitted! We'll be in touch within 3–5 days.");
+                    document.getElementById("applyForm").reset();
+                    document.getElementById("resumeLabel").textContent = "Click to upload PDF, DOC or DOCX (max 5 MB)";
+                } else {
+                    showToast(data.message || "Something went wrong. Please email us directly.");
+                }
             })
-            .catch(function(err) {
-                console.error("EmailJS error:", err);
-                showToast("Something went wrong. Please email us directly.");
+            .catch(function (err) {
+                console.error("Submit error:", err);
+                showToast("Unable to reach server. Please email us directly.");
             })
-            .finally(function() {
+            .finally(function () {
                 btn.textContent = "Submit Application →";
                 btn.disabled = false;
             });
@@ -1875,11 +2236,12 @@ window.addEventListener("scroll", function () {
     chatbotWindow.addEventListener("click", (e) => e.stopPropagation());
     async function getAIResponse(msg) {
         const m = msg.toLowerCase();
-        if (m.includes("xml") || m.includes("epub")) return "Our XML & ePub Executive role focuses on digital publishing formats and conversion workflows. Click Apply Now to go to the application form!";
-        if (m.includes("data processing")) return "Our Data Processing Executive handles structured data workflows and quality checks. Click Apply Now to apply!";
-        if (m.includes("annotate") || m.includes("ai data") || m.includes("voice")) return "Our AI Data Annotator role covers both voice and non-voice annotation tasks for AI training datasets. Click Apply Now!";
-        if (m.includes("media") || m.includes("localisation") || m.includes("localization")) return "Our Media Localisation Editor role involves adapting media content across languages and formats. Click Apply Now!";
-        if (m.includes("apply") || m.includes("job") || m.includes("role") || m.includes("position")) return "We have openings in Technical, Data, Voice & AI, and Media. Click 'Apply Now' on any role to go straight to the application form!";
+        if (m.includes("xml") || m.includes("epub")) return "Our XML & ePub Executive converts manuscripts into validated XML and ePub files. Click Apply Now to apply!";
+if (m.includes("indesign") || m.includes("typeset")) return "Our InDesign Typesetting Executive typesets books and journals in Adobe InDesign. Click Apply Now!";
+if (m.includes("accessib") || m.includes("pdf")) return "Our PDF Accessibility Specialist tags and remediates PDFs for WCAG 2.1 and PDF/UA. Click Apply Now!";
+if (m.includes("copy edit") || m.includes("pre-edit") || m.includes("pre edit") || m.includes("editor") || m.includes("content writer")) return "We are hiring Copy Editor, Pre-Editor and Content Writer roles for editorial work. Click Apply Now on the role you like!";
+if (m.includes("data")) return "Our Data Executive enters and verifies data accurately from source documents. Click Apply Now!";
+if (m.includes("apply") || m.includes("job") || m.includes("role") || m.includes("position")) return "We have openings in Technical, Accessibility, Editorial, and Data. Click 'Apply Now' on any role to go to the application form!";
         if (m.includes("location") || m.includes("office") || m.includes("where")) return "We have offices in Thuckalay and Madurai, Tamil Nadu, India.";
         if (m.includes("contact") || m.includes("email") || m.includes("phone")) return "Email: <a href='mailto:contact@quatroxsolutions.com' style='color:#a0b4ff'>contact@quatroxsolutions.com</a> | Phone: <a href='tel:+917200801765' style='color:#a0b4ff'>+91 7200801765</a>";
         if (m.includes("hello") || m.includes("hi") || m.includes("hey")) return "Hi! 👋 I'm Quatro. Ask me about open roles, how to apply, or anything about Quatrox Solutions!";
