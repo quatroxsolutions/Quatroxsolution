@@ -1009,14 +1009,7 @@ document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { cl
 </script>
 
 
-<!-- EmailJS -->
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <script>
-var EJS_PUBLIC_KEY       = "eOLCPZHW3sfnApbFD";
-var EJS_SERVICE_ID       = "service_qoouqes";
-var EJS_TEMPLATE_CONTACT = "template_656lb9e";
-emailjs.init({ publicKey: EJS_PUBLIC_KEY });
-
 /* ── Nav behaviour (same as Services / Careers) ── */
 var navWrap = document.querySelector(".quatrox-nav-wrap"),
     qxMenu  = document.getElementById("qxMenu"),
@@ -1068,27 +1061,17 @@ document.addEventListener("DOMContentLoaded", function () {
 function handleContactSubmit(e) {
     e.preventDefault();
     var btn = document.getElementById("cx-submit");
-    btn.querySelector("span").textContent = "Sending...";
-    btn.disabled = true;
-    var params = {
-        from_name:  document.getElementById("c_name").value,
-        from_email: document.getElementById("c_email").value,
-        service:    document.getElementById("c_service").value,
-        message:    document.getElementById("c_message").value
-    };
-    emailjs.send(EJS_SERVICE_ID, EJS_TEMPLATE_CONTACT, params)
-        .then(function () {
-            showToast("✓ Message sent — we'll reply within 24 hours");
-            document.getElementById("contactForm").reset();
-        })
-        .catch(function (err) {
-            console.error("EmailJS error:", err);
-            showToast("Something went wrong. Please email us directly.");
-        })
-        .finally(function () {
-            btn.querySelector("span").textContent = "Send Message";
-            btn.disabled = false;
-        });
+    var name = document.getElementById("c_name").value;
+    var email = document.getElementById("c_email").value;
+    var service = document.getElementById("c_service").value;
+    var message = document.getElementById("c_message").value;
+    var subject = "Website enquiry - " + service;
+    var body = "Name: " + name + "\nEmail: " + email +
+        "\nService: " + service + "\n\nMessage:\n" + message;
+    btn.querySelector("span").textContent = "Send Message";
+    showToast("Opening your email app...");
+    window.location.href = "mailto:contact@quatroxsolutions.com?subject=" +
+        encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
 }
 function showToast(msg) {
     var t = document.getElementById("cxToast");
